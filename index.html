@@ -1,0 +1,1225 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Raj Furniture | Crafting Comfort & Quality Since 2002</title>
+  <meta name="description" content="Raj Furniture (Est. 2002) — Orthopedic mattresses, solid wood beds, luxury sofas, wardrobes, dining sets, and ergonomic office furniture crafted for generations." />
+
+  <!-- Google Fonts: Playfair Display & Plus Jakarta Sans -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500;1,600&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+
+  <!-- Tailwind CSS CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            walnut: {
+              DEFAULT: '#3E2723',
+              dark: '#2B1A17',
+              light: '#5D4037',
+            },
+            cream: {
+              DEFAULT: '#FAF8F5',
+              warm: '#F3EDE4',
+            },
+            ambercta: {
+              DEFAULT: '#D97706',
+              hover: '#B45309',
+              light: '#FEF3C7',
+            },
+            charcoal: '#1F2937',
+          },
+          fontFamily: {
+            serif: ['"Playfair Display"', 'Georgia', 'serif'],
+            sans: ['"Plus Jakarta Sans"', 'system-ui', '-apple-system', 'sans-serif'],
+          },
+          boxShadow: {
+            soft: '0 10px 30px -10px rgba(62, 39, 35, 0.10)',
+            card: '0 6px 24px -6px rgba(62, 39, 35, 0.08)',
+          },
+        },
+      },
+    };
+  </script>
+
+  <style>
+    body {
+      background-color: #FAF8F5;
+      color: #1F2937;
+      font-family: 'Plus Jakarta Sans', system-ui, sans-serif;
+    }
+
+    /* Subtle wood-grain inspired warm texture overlay for dark walnut bands */
+    .walnut-texture {
+      background-color: #3E2723;
+      background-image: radial-gradient(circle at 15% 20%, rgba(217, 119, 6, 0.14) 0%, transparent 45%),
+                        radial-gradient(circle at 85% 80%, rgba(250, 248, 245, 0.06) 0%, transparent 45%);
+    }
+
+    /* Smooth card entrance animation during filtering */
+    @keyframes fadeSlideUp {
+      from {
+        opacity: 0;
+        transform: translateY(12px);
+      }
+      to {
+        opacity: 1;
+        transform: translateY(0);
+      }
+    }
+
+    .animate-card {
+      animation: fadeSlideUp 0.35s ease-out forwards;
+    }
+
+    /* Custom scrollbar polish */
+    ::-webkit-scrollbar {
+      width: 9px;
+    }
+    ::-webkit-scrollbar-track {
+      background: #FAF8F5;
+    }
+    ::-webkit-scrollbar-thumb {
+      background: #C7B9AE;
+      border-radius: 9999px;
+    }
+    ::-webkit-scrollbar-thumb:hover {
+      background: #3E2723;
+    }
+  </style>
+</head>
+<body class="antialiased selection:bg-ambercta/20 selection:text-walnut">
+
+  <!-- ===================== STICKY NAVIGATION BAR ===================== -->
+  <header id="navbar" class="sticky top-0 z-40 bg-cream/95 backdrop-blur-md border-b border-walnut/10 transition-shadow duration-300">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex items-center justify-between h-20">
+
+        <!-- Brand Logo & Est. 2002 Badge -->
+        <a href="#home" class="flex items-center gap-3 group focus:outline-none">
+          <div class="w-11 h-11 rounded-xl bg-walnut text-cream flex items-center justify-center shadow-sm group-hover:bg-walnut-dark transition-colors">
+            <!-- Minimalist Heritage Chair/Craft Monogram SVG -->
+            <svg class="w-6 h-6 text-amber-400" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M5 11V7a3 3 0 0 1 3-3h8a3 3 0 0 1 3 3v4" />
+              <path d="M3 14a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2v3H3v-3Z" />
+              <path d="M5 17v3" />
+              <path d="M19 17v3" />
+            </svg>
+          </div>
+          <div>
+            <div class="flex items-center gap-2">
+              <span class="font-serif text-xl sm:text-2xl font-bold tracking-tight text-walnut">Raj Furniture</span>
+              <span class="hidden sm:inline-flex items-center px-2 py-0.5 rounded-full text-[11px] font-semibold tracking-wide uppercase bg-ambercta/15 text-walnut border border-ambercta/30">
+                Est. 2002
+              </span>
+            </div>
+            <p class="text-xs text-stone-500 hidden sm:block">Quality Furniture &amp; Orthopedic Bedding</p>
+          </div>
+        </a>
+
+        <!-- Desktop Navigation Links -->
+        <nav class="hidden lg:flex items-center gap-7" aria-label="Primary Navigation">
+          <a href="#home" class="nav-link text-sm font-medium text-charcoal hover:text-ambercta transition-colors">Home</a>
+          <a href="#catalog" class="nav-link text-sm font-medium text-charcoal hover:text-ambercta transition-colors">Catalog</a>
+          <a href="#why-us" class="nav-link text-sm font-medium text-charcoal hover:text-ambercta transition-colors">Why Us</a>
+          <a href="#custom-orders" class="nav-link text-sm font-medium text-charcoal hover:text-ambercta transition-colors">Custom Orders</a>
+          <a href="#contact" class="nav-link text-sm font-medium text-charcoal hover:text-ambercta transition-colors">Contact</a>
+        </nav>
+
+        <!-- Direct Action Buttons (Desktop) -->
+        <div class="hidden md:flex items-center gap-3">
+          <a href="tel:+919975496989" class="inline-flex items-center gap-2 px-4 py-2.5 rounded-lg text-sm font-semibold text-walnut border border-walnut/25 bg-white hover:bg-cream-warm transition-colors">
+            <svg class="w-4 h-4 text-ambercta" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/>
+            </svg>
+            Call Now
+          </a>
+          <a href="https://wa.me/919975496989?text=Hello%20Raj%20Furniture%2C%20I%20would%20like%20to%20inquire%20about%20your%20furniture%20collection." target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-2 px-4 py-2.5 rounded-lg text-sm font-semibold text-white bg-ambercta hover:bg-ambercta-hover shadow-sm transition-all">
+            <svg class="w-4 h-4" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+              <path d="M12.031 2c-5.516 0-9.969 4.453-9.969 9.969 0 1.766.469 3.484 1.344 5l-1.406 5.156 5.281-1.391c1.469.797 3.109 1.219 4.75 1.219 5.516 0 9.969-4.453 9.969-9.969S17.547 2 12.031 2zm5.813 14.125c-.25.703-1.438 1.344-2 1.422-.516.078-1.172.109-1.891-.125-.438-.141-1-.328-1.719-.641-3.031-1.313-5.016-4.375-5.172-4.578-.156-.203-1.234-1.641-1.234-3.125s.781-2.219 1.063-2.516c.281-.297.609-.375.813-.375.203 0 .406 0 .578.016.188.016.438-.078.688.531.25.609.859 2.094.938 2.25.078.156.125.344.016.547-.109.203-.156.328-.313.5-.156.172-.328.391-.469.531-.156.156-.328.328-.141.641.188.313.844 1.391 1.813 2.25 1.25 1.109 2.297 1.453 2.609 1.609.313.156.5.125.688-.078.188-.203.797-.922 1.016-1.234.219-.313.422-.266.719-.156.297.109 1.875.891 2.203 1.047.328.156.547.234.625.359.078.125.078.734-.172 1.438z"/>
+            </svg>
+            WhatsApp Inquiry
+          </a>
+        </div>
+
+        <!-- Mobile Menu Toggle -->
+        <button id="mobile-menu-btn" type="button" class="lg:hidden inline-flex items-center justify-center p-2.5 rounded-lg text-walnut hover:bg-cream-warm focus:outline-none focus:ring-2 focus:ring-ambercta" aria-controls="mobile-menu" aria-expanded="false" aria-label="Toggle navigation menu">
+          <svg id="menu-icon-open" class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M4 6h16M4 12h16M4 18h16" />
+          </svg>
+          <svg id="menu-icon-close" class="hidden w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12" />
+          </svg>
+        </button>
+      </div>
+    </div>
+
+    <!-- Mobile Dropdown Menu -->
+    <div id="mobile-menu" class="hidden lg:hidden border-t border-walnut/10 bg-cream px-4 pt-3 pb-6 space-y-2 shadow-lg">
+      <a href="#home" class="mobile-nav-link block px-3 py-2.5 rounded-lg text-base font-medium text-charcoal hover:bg-cream-warm hover:text-walnut">Home</a>
+      <a href="#catalog" class="mobile-nav-link block px-3 py-2.5 rounded-lg text-base font-medium text-charcoal hover:bg-cream-warm hover:text-walnut">Catalog</a>
+      <a href="#why-us" class="mobile-nav-link block px-3 py-2.5 rounded-lg text-base font-medium text-charcoal hover:bg-cream-warm hover:text-walnut">Why Us</a>
+      <a href="#custom-orders" class="mobile-nav-link block px-3 py-2.5 rounded-lg text-base font-medium text-charcoal hover:bg-cream-warm hover:text-walnut">Custom Orders</a>
+      <a href="#contact" class="mobile-nav-link block px-3 py-2.5 rounded-lg text-base font-medium text-charcoal hover:bg-cream-warm hover:text-walnut">Contact</a>
+
+      <div class="pt-3 grid grid-cols-1 sm:grid-cols-2 gap-3 border-t border-walnut/10">
+        <a href="tel:+919975496989" class="flex items-center justify-center gap-2 px-4 py-3 rounded-lg text-sm font-semibold text-walnut border border-walnut/25 bg-white">
+          <svg class="w-4 h-4 text-ambercta" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+          Call +91 9975496989
+        </a>
+        <a href="https://wa.me/919975496989?text=Hello%20Raj%20Furniture%2C%20I%20would%20like%20to%20inquire%20about%20your%20furniture." target="_blank" rel="noopener noreferrer" class="flex items-center justify-center gap-2 px-4 py-3 rounded-lg text-sm font-semibold text-white bg-ambercta">
+          WhatsApp Inquiry
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- ===================== HERO SECTION ===================== -->
+    <section id="home" class="relative overflow-hidden pt-10 pb-16 sm:pt-14 sm:pb-24 lg:pt-16 lg:pb-24">
+      <!-- Warm Ambient Backdrop Accent -->
+      <div class="absolute inset-x-0 top-0 -z-10 h-[520px] bg-gradient-to-b from-cream-warm/80 to-cream pointer-events-none"></div>
+
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-12 items-center">
+
+          <!-- Left Copy Column -->
+          <div class="lg:col-span-6 space-y-6">
+            <div class="inline-flex items-center gap-2.5 px-3.5 py-1.5 rounded-full bg-white border border-walnut/15 shadow-sm">
+              <span class="w-2 h-2 rounded-full bg-ambercta"></span>
+              <span class="text-xs sm:text-sm font-semibold text-walnut tracking-wide">
+                Est. 2002 &bull; 24+ Years of Craftsmanship
+              </span>
+            </div>
+
+            <h1 class="font-serif text-4xl sm:text-5xl lg:text-[3.35rem] font-bold text-walnut leading-[1.12] tracking-tight">
+              Crafting Comfort &amp; Quality for Your Home <span class="italic text-ambercta">Since 2002.</span>
+            </h1>
+
+            <p class="text-base sm:text-lg text-charcoal/85 leading-relaxed max-w-xl">
+              From orthopedic mattresses and luxury sofas to durable office and bedroom furniture&mdash;built to last for generations.
+            </p>
+
+            <!-- Hero CTAs -->
+            <div class="flex flex-col sm:flex-row gap-4 pt-2">
+              <a href="#catalog" class="inline-flex items-center justify-center gap-2 px-7 py-3.5 rounded-xl text-base font-semibold text-white bg-ambercta hover:bg-ambercta-hover shadow-soft transition-all transform hover:-translate-y-0.5">
+                Explore Our Collection
+                <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M5 12h14"/><path d="m12 5 7 7-7 7"/>
+                </svg>
+              </a>
+              <a href="#contact" class="inline-flex items-center justify-center gap-2 px-7 py-3.5 rounded-xl text-base font-semibold text-walnut bg-white border-2 border-walnut/20 hover:border-walnut/40 hover:bg-cream-warm transition-all">
+                Get a Free Quote
+              </a>
+            </div>
+
+            <!-- Subtle Heritage Metrics -->
+            <div class="pt-5 border-t border-walnut/10 grid grid-cols-3 gap-4 max-w-lg">
+              <div>
+                <p class="font-serif text-2xl sm:text-3xl font-bold text-walnut">24+</p>
+                <p class="text-xs sm:text-sm text-stone-600">Years Serving Homes</p>
+              </div>
+              <div>
+                <p class="font-serif text-2xl sm:text-3xl font-bold text-walnut">100%</p>
+                <p class="text-xs sm:text-sm text-stone-600">Seasoned Materials</p>
+              </div>
+              <div>
+                <p class="font-serif text-2xl sm:text-3xl font-bold text-walnut">Custom</p>
+                <p class="text-xs sm:text-sm text-stone-600">Tailored Dimensions</p>
+              </div>
+            </div>
+          </div>
+
+          <!-- Right Visual Banner: Sunlit Modern Living & Bedroom Interior -->
+          <div class="lg:col-span-6 relative">
+            <div class="relative rounded-3xl overflow-hidden shadow-2xl border-4 border-white aspect-[4/3] sm:aspect-[16/12]">
+              <img
+                src="https://images.unsplash.com/photo-1616047006789-b7af5afb8c20?auto=format&fit=crop&w=1600&q=85"
+                alt="Sunlit modern living room interior featuring a warm luxury sofa and handcrafted wooden furniture"
+                class="w-full h-full object-cover"
+                loading="eager"
+              />
+              <div class="absolute inset-0 bg-gradient-to-t from-walnut-dark/55 via-transparent to-transparent"></div>
+              <div class="absolute bottom-4 left-4 right-4 sm:bottom-6 sm:left-6 flex items-end justify-between gap-4">
+                <div class="text-white">
+                  <p class="text-xs uppercase tracking-widest text-amber-300 font-semibold">Showroom Collection</p>
+                  <p class="font-serif text-lg sm:text-xl font-semibold">Living Room &amp; Bedroom Suites</p>
+                </div>
+              </div>
+            </div>
+
+            <!-- Overlapping Sunlit Bedroom Vignette Card -->
+            <div class="hidden sm:block absolute -bottom-6 -left-6 w-52 md:w-60 rounded-2xl overflow-hidden shadow-xl border-4 border-white bg-white">
+              <div class="aspect-[4/3]">
+                <img
+                  src="https://images.unsplash.com/photo-1631049421450-348ccd7f8949?auto=format&fit=crop&w=800&q=80"
+                  alt="Warm wooden bed frame with comfortable orthopedic mattress"
+                  class="w-full h-full object-cover"
+                  loading="eager"
+                />
+              </div>
+              <div class="px-3.5 py-2.5 bg-white">
+                <p class="text-xs font-bold text-walnut">Solid Wood &amp; Sleep Studio</p>
+                <p class="text-[11px] text-stone-500">Orthopedic Comfort Since 2002</p>
+              </div>
+            </div>
+
+            <!-- Floating Direct Store Badge -->
+            <div class="hidden md:flex items-center gap-3 absolute -top-4 -right-3 bg-white px-4 py-3 rounded-2xl shadow-lg border border-walnut/10">
+              <div class="w-10 h-10 rounded-full bg-ambercta/15 text-ambercta flex items-center justify-center">
+                <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><path d="m9 12 2 2 4-4"/></svg>
+              </div>
+              <div>
+                <p class="text-xs font-bold text-walnut">Direct Store Pricing</p>
+                <p class="text-[11px] text-stone-500">Zero Middleman Markup</p>
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== TRUST & HERITAGE STRIP ===================== -->
+    <section aria-label="Trust and Heritage Highlights" class="bg-walnut text-cream py-8 border-y border-walnut-dark">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6 lg:gap-8">
+
+          <div class="flex items-center gap-4">
+            <div class="w-12 h-12 rounded-xl bg-white/10 border border-white/15 flex items-center justify-center shrink-0 text-amber-400">
+              <svg class="w-6 h-6" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="8" r="6"/><path d="M15.477 12.89 17 22l-5-3-5 3 1.523-9.11"/></svg>
+            </div>
+            <div>
+              <h2 class="font-semibold text-base text-white">24+ Years of Trust</h2>
+              <p class="text-xs text-cream/75">Serving families since 2002</p>
+            </div>
+          </div>
+
+          <div class="flex items-center gap-4">
+            <div class="w-12 h-12 rounded-xl bg-white/10 border border-white/15 flex items-center justify-center shrink-0 text-amber-400">
+              <svg class="w-6 h-6" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><path d="m9 12 2 2 4-4"/></svg>
+            </div>
+            <div>
+              <h2 class="font-semibold text-base text-white">100% Quality Assurance</h2>
+              <p class="text-xs text-cream/75">Tested hardwood &amp; certified foam</p>
+            </div>
+          </div>
+
+          <div class="flex items-center gap-4">
+            <div class="w-12 h-12 rounded-xl bg-white/10 border border-white/15 flex items-center justify-center shrink-0 text-amber-400">
+              <svg class="w-6 h-6" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21.3 15.3a2.4 2.4 0 0 1 0 3.4l-2.6 2.6a2.4 2.4 0 0 1-3.4 0L2.7 8.7a2.41 2.41 0 0 1 0-3.4l2.6-2.6a2.41 2.41 0 0 1 3.4 0Z"/><path d="m14.5 12.5 2-2"/><path d="m11.5 9.5 2-2"/><path d="m8.5 6.5 2-2"/><path d="m17.5 15.5 2-2"/></svg>
+            </div>
+            <div>
+              <h2 class="font-semibold text-base text-white">Custom Sizes Available</h2>
+              <p class="text-xs text-cream/75">Built to match your room layout</p>
+            </div>
+          </div>
+
+          <div class="flex items-center gap-4">
+            <div class="w-12 h-12 rounded-xl bg-white/10 border border-white/15 flex items-center justify-center shrink-0 text-amber-400">
+              <svg class="w-6 h-6" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 18V6a2 2 0 0 0-2-2H4a2 2 0 0 0-2 2v11a1 1 0 0 0 1 1h2"/><path d="M15 18H9"/><path d="M19 18h2a1 1 0 0 0 1-1v-3.65a1 1 0 0 0-.22-.624l-3.48-4.35A1 1 0 0 0 17.52 8H14"/><circle cx="17" cy="18" r="2"/><circle cx="7" cy="18" r="2"/></svg>
+            </div>
+            <div>
+              <h2 class="font-semibold text-base text-white">Home Delivery &amp; Setup</h2>
+              <p class="text-xs text-cream/75">Safe doorstep assembly &amp; care</p>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== INTERACTIVE PRODUCT CATALOG ===================== -->
+    <section id="catalog" class="py-16 sm:py-24">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+
+        <!-- Section Header -->
+        <div class="flex flex-col md:flex-row md:items-end justify-between gap-6 mb-10">
+          <div class="max-w-2xl">
+            <span class="text-xs font-bold uppercase tracking-widest text-ambercta">Our Curated Catalog</span>
+            <h2 class="font-serif text-3xl sm:text-4xl font-bold text-walnut mt-2">
+              Furniture &amp; Sleep Solutions for Every Room
+            </h2>
+            <p class="text-charcoal/80 mt-3 text-base">
+              Browse our signature range below. Every piece can be ordered in standard sizes or customized to your exact dimensions and wood finish.
+            </p>
+          </div>
+          <div class="text-sm text-stone-600 font-medium">
+            Showing <span id="catalog-count" class="font-bold text-walnut">13</span> crafted pieces
+          </div>
+        </div>
+
+        <!-- Category Filter Buttons -->
+        <div class="flex flex-wrap items-center gap-2.5 sm:gap-3 mb-10" role="tablist" aria-label="Product categories">
+          <button type="button" data-category="all" class="filter-btn active px-5 py-2.5 rounded-full text-sm font-semibold transition-all bg-walnut text-white shadow-sm">
+            All Categories
+          </button>
+          <button type="button" data-category="sleep" class="filter-btn px-5 py-2.5 rounded-full text-sm font-semibold transition-all bg-white text-walnut border border-walnut/20 hover:bg-cream-warm">
+            Sleep &amp; Bedding
+          </button>
+          <button type="button" data-category="living" class="filter-btn px-5 py-2.5 rounded-full text-sm font-semibold transition-all bg-white text-walnut border border-walnut/20 hover:bg-cream-warm">
+            Living Room
+          </button>
+          <button type="button" data-category="storage" class="filter-btn px-5 py-2.5 rounded-full text-sm font-semibold transition-all bg-white text-walnut border border-walnut/20 hover:bg-cream-warm">
+            Storage &amp; Dining
+          </button>
+          <button type="button" data-category="office" class="filter-btn px-5 py-2.5 rounded-full text-sm font-semibold transition-all bg-white text-walnut border border-walnut/20 hover:bg-cream-warm">
+            Office Furniture
+          </button>
+        </div>
+
+        <!-- Product Grid (Populated cleanly by JS from structured catalog data) -->
+        <div id="catalog-grid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-7">
+          <!-- Cards rendered via JavaScript for clean single-source-of-truth & instant filtering -->
+        </div>
+
+      </div>
+    </section>
+
+    <!-- ===================== CUSTOM ORDERS BANNER ===================== -->
+    <section id="custom-orders" class="py-16 sm:py-20 walnut-texture text-cream">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 items-center">
+          <div class="lg:col-span-7 space-y-5">
+            <span class="inline-block px-3 py-1 rounded-full text-xs font-semibold uppercase tracking-widest bg-ambercta/20 text-amber-300 border border-amber-400/30">
+              Made to Measure
+            </span>
+            <h2 class="font-serif text-3xl sm:text-4xl font-bold text-white leading-tight">
+              Need a Custom Size, Shade, or Storage Layout?
+            </h2>
+            <p class="text-cream/85 text-base sm:text-lg leading-relaxed">
+              Every Indian home is unique. Whether it’s a corner L-shaped sofa for a compact living room, a floor-to-ceiling wardrobe, or a custom-inch orthopedic mattress, we craft furniture to fit your exact wall and floor measurements.
+            </p>
+            <div class="grid grid-cols-1 sm:grid-cols-3 gap-4 pt-2">
+              <div class="bg-white/10 border border-white/10 rounded-xl p-4">
+                <p class="text-amber-400 font-serif text-xl font-bold">01.</p>
+                <p class="font-semibold text-white text-sm mt-1">Share Dimensions</p>
+                <p class="text-xs text-cream/75 mt-1">Send room sizes or photos directly on WhatsApp.</p>
+              </div>
+              <div class="bg-white/10 border border-white/10 rounded-xl p-4">
+                <p class="text-amber-400 font-serif text-xl font-bold">02.</p>
+                <p class="font-semibold text-white text-sm mt-1">Pick Finish &amp; Fabric</p>
+                <p class="text-xs text-cream/75 mt-1">Choose walnut, teak, matte polish, or velvet/linen.</p>
+              </div>
+              <div class="bg-white/10 border border-white/10 rounded-xl p-4">
+                <p class="text-amber-400 font-serif text-xl font-bold">03.</p>
+                <p class="font-semibold text-white text-sm mt-1">Crafted &amp; Installed</p>
+                <p class="text-xs text-cream/75 mt-1">Built in our workshop and assembled at your home.</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="lg:col-span-5">
+            <div class="bg-cream text-charcoal rounded-2xl p-6 sm:p-8 shadow-2xl border border-ambercta/20">
+              <h3 class="font-serif text-2xl font-bold text-walnut">Start a Custom Order</h3>
+              <p class="text-sm text-stone-600 mt-2 leading-relaxed">
+                Speak directly with Munna Nadaf for honest material guidance, transparent direct-store pricing, and delivery timelines.
+              </p>
+              <ul class="mt-5 space-y-2.5 text-sm text-charcoal">
+                <li class="flex items-center gap-2.5">
+                  <svg class="w-5 h-5 text-ambercta shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="20 6 9 17 4 12"/></svg>
+                  Custom Mattress Lengths &amp; Thicknesses (4" to 10")
+                </li>
+                <li class="flex items-center gap-2.5">
+                  <svg class="w-5 h-5 text-ambercta shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="20 6 9 17 4 12"/></svg>
+                  Hydraulic Storage &amp; Box-Bed Customization
+                </li>
+                <li class="flex items-center gap-2.5">
+                  <svg class="w-5 h-5 text-ambercta shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="20 6 9 17 4 12"/></svg>
+                  Bulk &amp; Full-Home / Office Setup Packages
+                </li>
+              </ul>
+              <div class="mt-6 flex flex-col gap-3">
+                <a href="https://wa.me/919975496989?text=Hello%20Raj%20Furniture%2C%20I%20would%20like%20to%20discuss%20a%20custom-sized%20furniture%20order." target="_blank" rel="noopener noreferrer" class="w-full inline-flex items-center justify-center gap-2 px-5 py-3.5 rounded-xl text-sm font-semibold text-white bg-ambercta hover:bg-ambercta-hover transition-colors shadow-sm">
+                  Discuss Custom Order on WhatsApp
+                </a>
+                <a href="#contact" onclick="selectCatalogItem('Custom Size / Made-to-Order Furniture')" class="w-full inline-flex items-center justify-center px-5 py-3 rounded-xl text-sm font-semibold text-walnut bg-cream-warm hover:bg-walnut/10 transition-colors">
+                  Fill Custom Inquiry Form
+                </a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== WHY CHOOSE RAJ FURNITURE ===================== -->
+    <section id="why-us" class="py-16 sm:py-24 bg-cream-warm/60">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
+
+          <!-- Left Visual: Craftsmanship Workshop -->
+          <div class="lg:col-span-5 relative">
+            <div class="rounded-3xl overflow-hidden shadow-xl border-4 border-white aspect-[4/4.3]">
+              <img
+                src="https://images.unsplash.com/photo-1769430838012-8e1270d41f46?auto=format&fit=crop&w=1000&q=80"
+                alt="Skilled carpenters crafting durable wooden furniture inside an Indian workshop"
+                class="w-full h-full object-cover"
+                loading="lazy"
+              />
+            </div>
+            <div class="absolute -bottom-5 right-4 sm:-right-5 bg-walnut text-cream px-6 py-4 rounded-2xl shadow-xl border border-amber-400/30">
+              <p class="font-serif text-3xl font-bold text-amber-400">2002</p>
+              <p class="text-xs uppercase tracking-wider text-cream/90 font-medium">Serving With Honesty</p>
+            </div>
+          </div>
+
+          <!-- Right Personal Note from Munna Nadaf -->
+          <div class="lg:col-span-7 space-y-6">
+            <div>
+              <span class="text-xs font-bold uppercase tracking-widest text-ambercta">Why Choose Raj Furniture</span>
+              <h2 class="font-serif text-3xl sm:text-4xl font-bold text-walnut mt-2">
+                A Personal Promise of Honesty &amp; Lasting Craft
+              </h2>
+            </div>
+
+            <blockquote class="relative bg-white rounded-2xl p-6 sm:p-8 shadow-card border border-walnut/10">
+              <svg class="w-9 h-9 text-ambercta/25 mb-3" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                <path d="M14.017 21v-7.391c0-5.704 3.731-9.57 8.983-10.609l.995 2.151c-2.432.917-3.995 3.638-3.995 5.849h4v10h-9.983zm-14.017 0v-7.391c0-5.704 3.748-9.57 9-10.609l.996 2.151c-2.433.917-3.996 3.638-3.996 5.849h3.983v10h-9.983z"/>
+              </svg>
+              <p class="text-charcoal/90 text-base sm:text-lg leading-relaxed italic font-serif">
+                &ldquo;When we opened Raj Furniture in 2002, our goal was simple: never sell a bed, sofa, or mattress that we wouldn&rsquo;t proudly put in our own home. Over 24 years later, our customers still come back to us&mdash;and bring their children along&mdash;because we believe in honest advice, solid materials, direct-from-store pricing, and furniture built to fit your home for decades.&rdquo;
+              </p>
+              <footer class="mt-5 pt-4 border-t border-walnut/10 flex items-center justify-between flex-wrap gap-3">
+                <div>
+                  <p class="font-bold text-walnut text-base">Munna Nadaf</p>
+                  <p class="text-xs text-stone-500 font-medium">Founder &amp; Owner, Raj Furniture (Since 2002)</p>
+                </div>
+                <span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full text-xs font-semibold bg-ambercta/10 text-walnut">
+                  Direct-from-Store Guarantee
+                </span>
+              </footer>
+            </blockquote>
+
+            <!-- 4 Key Pillars -->
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-4 pt-2">
+              <div class="flex items-start gap-3.5 bg-white/80 p-4 rounded-xl border border-walnut/10">
+                <div class="w-9 h-9 rounded-lg bg-walnut text-amber-400 flex items-center justify-center shrink-0">
+                  <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2v20M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"/></svg>
+                </div>
+                <div>
+                  <h3 class="font-bold text-walnut text-sm">Direct-from-Store Pricing</h3>
+                  <p class="text-xs text-stone-600 mt-1">Fair, transparent rates with no inflated showroom or broker commissions.</p>
+                </div>
+              </div>
+
+              <div class="flex items-start gap-3.5 bg-white/80 p-4 rounded-xl border border-walnut/10">
+                <div class="w-9 h-9 rounded-lg bg-walnut text-amber-400 flex items-center justify-center shrink-0">
+                  <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+                </div>
+                <div>
+                  <h3 class="font-bold text-walnut text-sm">Durable Core Materials</h3>
+                  <p class="text-xs text-stone-600 mt-1">Termite-treated timber, heavy-gauge plywood, and high-resilience cushions.</p>
+                </div>
+              </div>
+
+              <div class="flex items-start gap-3.5 bg-white/80 p-4 rounded-xl border border-walnut/10">
+                <div class="w-9 h-9 rounded-lg bg-walnut text-amber-400 flex items-center justify-center shrink-0">
+                  <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M19 21v-2a4 4 0 0 0-4-4H9a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/></svg>
+                </div>
+                <div>
+                  <h3 class="font-bold text-walnut text-sm">Honest Service Since 2002</h3>
+                  <p class="text-xs text-stone-600 mt-1">Personal guidance on mattress firmness, ergonomics, and maintenance.</p>
+                </div>
+              </div>
+
+              <div class="flex items-start gap-3.5 bg-white/80 p-4 rounded-xl border border-walnut/10">
+                <div class="w-9 h-9 rounded-lg bg-walnut text-amber-400 flex items-center justify-center shrink-0">
+                  <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="2"/><path d="M3 9h18"/><path d="M9 21V9"/></svg>
+                </div>
+                <div>
+                  <h3 class="font-bold text-walnut text-sm">Tailored Custom Dimensions</h3>
+                  <p class="text-xs text-stone-600 mt-1">Every bed, cupboard, and sofa can be adjusted to fit your exact space.</p>
+                </div>
+              </div>
+            </div>
+
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== CUSTOMER TESTIMONIALS ===================== -->
+    <section id="testimonials" class="py-16 sm:py-24">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="text-center max-w-2xl mx-auto mb-12">
+          <span class="text-xs font-bold uppercase tracking-widest text-ambercta">Trusted by Generations</span>
+          <h2 class="font-serif text-3xl sm:text-4xl font-bold text-walnut mt-2">
+            Words From Happy Families &amp; Offices
+          </h2>
+          <p class="text-charcoal/80 mt-3 text-base">
+            Real feedback from homeowners and business owners who chose Raj Furniture for quality and peace of mind.
+          </p>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-7">
+          <!-- Review 1 -->
+          <article class="bg-white rounded-2xl p-7 shadow-card border border-walnut/10 flex flex-col justify-between">
+            <div>
+              <div class="flex items-center gap-1 text-ambercta mb-4" aria-label="5 out of 5 stars">
+                <svg class="w-4 h-4 fill-current" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.286 3.967a1 1 0 00.95.69h4.172c.969 0 1.371 1.24.588 1.81l-3.375 2.453a1 1 0 00-.364 1.118l1.287 3.966c.3.922-.755 1.688-1.54 1.118l-3.375-2.452a1 1 0 00-1.175 0l-3.375 2.452c-.784.57-1.838-.196-1.539-1.118l1.287-3.966a1 1 0 00-.364-1.118L2.049 9.394c-.783-.57-.38-1.81.588-1.81h4.172a1 1 0 00.95-.69l1.29-3.967z"/></svg>
+                <svg class="w-4 h-4 fill-current" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.286 3.967a1 1 0 00.95.69h4.172c.969 0 1.371 1.24.588 1.81l-3.375 2.453a1 1 0 00-.364 1.118l1.287 3.966c.3.922-.755 1.688-1.54 1.118l-3.375-2.452a1 1 0 00-1.175 0l-3.375 2.452c-.784.57-1.838-.196-1.539-1.118l1.287-3.966a1 1 0 00-.364-1.118L2.049 9.394c-.783-.57-.38-1.81.588-1.81h4.172a1 1 0 00.95-.69l1.29-3.967z"/></svg>
+                <svg class="w-4 h-4 fill-current" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.286 3.967a1 1 0 00.95.69h4.172c.969 0 1.371 1.24.588 1.81l-3.375 2.453a1 1 0 00-.364 1.118l1.287 3.966c.3.922-.755 1.688-1.54 1.118l-3.375-2.452a1 1 0 00-1.175 0l-3.375 2.452c-.784.57-1.838-.196-1.539-1.118l1.287-3.966a1 1 0 00-.364-1.118L2.049 9.394c-.783-.57-.38-1.81.588-1.81h4.172a1 1 0 00.95-.69l1.29-3.967z"/></svg>
+                <svg class="w-4 h-4 fill-current" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.286 3.967a1 1 0 00.95.69h4.172c.969 0 1.371 1.24.588 1.81l-3.375 2.453a1 1 0 00-.364 1.118l1.287 3.966c.3.922-.755 1.688-1.54 1.118l-3.375-2.452a1 1 0 00-1.175 0l-3.375 2.452c-.784.57-1.838-.196-1.539-1.118l1.287-3.966a1 1 0 00-.364-1.118L2.049 9.394c-.783-.57-.38-1.81.588-1.81h4.172a1 1 0 00.95-.69l1.29-3.967z"/></svg>
+                <svg class="w-4 h-4 fill-current" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.286 3.967a1 1 0 00.95.69h4.172c.969 0 1.371 1.24.588 1.81l-3.375 2.453a1 1 0 00-.364 1.118l1.287 3.966c.3.922-.755 1.688-1.54 1.118l-3.375-2.452a1 1 0 00-1.175 0l-3.375 2.452c-.784.57-1.838-.196-1.539-1.118l1.287-3.966a1 1 0 00-.364-1.118L2.049 9.394c-.783-.57-.38-1.81.588-1.81h4.172a1 1 0 00.95-.69l1.29-3.967z"/></svg>
+              </div>
+              <p class="text-charcoal/85 text-sm sm:text-base leading-relaxed">
+                &ldquo;We bought a King-size wooden storage bed and a 3+1+1 sofa set 6 years ago, and both still look and feel rock solid. Not a single creak or sag. Munna bhai guided us honestly on the wood polish and fabric—truly unbeatable durability.&rdquo;
+              </p>
+            </div>
+            <div class="mt-6 pt-4 border-t border-walnut/10 flex items-center gap-3">
+              <div class="w-10 h-10 rounded-full bg-walnut text-cream font-serif font-bold flex items-center justify-center text-sm">RS</div>
+              <div>
+                <p class="font-bold text-walnut text-sm">Rajesh Kulkarni</p>
+                <p class="text-xs text-stone-500">Purchased Wooden Bed &amp; Sofa Set</p>
+              </div>
+            </div>
+          </article>
+
+          <!-- Review 2 -->
+          <article class="bg-white rounded-2xl p-7 shadow-card border border-walnut/10 flex flex-col justify-between">
+            <div>
+              <div class="flex items-center gap-1 text-ambercta mb-4" aria-label="5 out of 5 stars">
+                <svg class="w-4 h-4 fill-current" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.286 3.967a1 1 0 00.95.69h4.172c.969 0 1.371 1.24.588 1.81l-3.375 2.453a1 1 0 00-.364 1.118l1.287 3.966c.3.922-.755 1.688-1.54 1.118l-3.375-2.452a1 1 0 00-1.175 0l-3.375 2.452c-.784.57-1.838-.196-1.539-1.118l1.287-3.966a1 1 0 00-.364-1.118L2.049 9.394c-.783-.57-.38-1.81.588-1.81h4.172a1 1 0 00.95-.69l1.29-3.967z"/></svg>
+                <svg class="w-4 h-4 fill-current" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.286 3.967a1 1 0 00.95.69h4.172c.969 0 1.371 1.24.588 1.81l-3.375 2.453a1 1 0 00-.364 1.118l1.287 3.966c.3.922-.755 1.688-1.54 1.118l-3.375-2.452a1 1 0 00-1.175 0l-3.375 2.452c-.784.57-1.838-.196-1.539-1.118l1.287-3.966a1 1 0 00-.364-1.118L2.049 9.394c-.783-.57-.38-1.81.588-1.81h4.172a1 1 0 00.95-.69l1.29-3.967z"/></svg>
+                <svg class="w-4 h-4 fill-current" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.286 3.967a1 1 0 00.95.69h4.172c.969 0 1.371 1.24.588 1.81l-3.375 2.453a1 1 0 00-.364 1.118l1.287 3.966c.3.922-.755 1.688-1.54 1.118l-3.375-2.452a1 1 0 00-1.175 0l-3.375 2.452c-.784.57-1.838-.196-1.539-1.118l1.287-3.966a1 1 0 00-.364-1.118L2.049 9.394c-.783-.57-.38-1.81.588-1.81h4.172a1 1 0 00.95-.69l1.29-3.967z"/></svg>
+                <svg class="w-4 h-4 fill-current" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.286 3.967a1 1 0 00.95.69h4.172c.969 0 1.371 1.24.588 1.81l-3.375 2.453a1 1 0 00-.364 1.118l1.287 3.966c.3.922-.755 1.688-1.54 1.118l-3.375-2.452a1 1 0 00-1.175 0l-3.375 2.452c-.784.57-1.838-.196-1.539-1.118l1.287-3.966a1 1 0 00-.364-1.118L2.049 9.394c-.783-.57-.38-1.81.588-1.81h4.172a1 1 0 00.95-.69l1.29-3.967z"/></svg>
+                <svg class="w-4 h-4 fill-current" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.286 3.967a1 1 0 00.95.69h4.172c.969 0 1.371 1.24.588 1.81l-3.375 2.453a1 1 0 00-.364 1.118l1.287 3.966c.3.922-.755 1.688-1.54 1.118l-3.375-2.452a1 1 0 00-1.175 0l-3.375 2.452c-.784.57-1.838-.196-1.539-1.118l1.287-3.966a1 1 0 00-.364-1.118L2.049 9.394c-.783-.57-.38-1.81.588-1.81h4.172a1 1 0 00.95-.69l1.29-3.967z"/></svg>
+              </div>
+              <p class="text-charcoal/85 text-sm sm:text-base leading-relaxed">
+                &ldquo;My parents were struggling with lower back pain, and the orthopedic mattress recommended by Munna Nadaf made an immediate difference. We also picked up memory foam pillows and got custom dimensions delivered right on time.&rdquo;
+              </p>
+            </div>
+            <div class="mt-6 pt-4 border-t border-walnut/10 flex items-center gap-3">
+              <div class="w-10 h-10 rounded-full bg-ambercta text-white font-serif font-bold flex items-center justify-center text-sm">SD</div>
+              <div>
+                <p class="font-bold text-walnut text-sm">Sneha Deshmukh</p>
+                <p class="text-xs text-stone-500">Purchased Orthopedic Mattress &amp; Pillows</p>
+              </div>
+            </div>
+          </article>
+
+          <!-- Review 3 -->
+          <article class="bg-white rounded-2xl p-7 shadow-card border border-walnut/10 flex flex-col justify-between">
+            <div>
+              <div class="flex items-center gap-1 text-ambercta mb-4" aria-label="5 out of 5 stars">
+                <svg class="w-4 h-4 fill-current" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.286 3.967a1 1 0 00.95.69h4.172c.969 0 1.371 1.24.588 1.81l-3.375 2.453a1 1 0 00-.364 1.118l1.287 3.966c.3.922-.755 1.688-1.54 1.118l-3.375-2.452a1 1 0 00-1.175 0l-3.375 2.452c-.784.57-1.838-.196-1.539-1.118l1.287-3.966a1 1 0 00-.364-1.118L2.049 9.394c-.783-.57-.38-1.81.588-1.81h4.172a1 1 0 00.95-.69l1.29-3.967z"/></svg>
+                <svg class="w-4 h-4 fill-current" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.286 3.967a1 1 0 00.95.69h4.172c.969 0 1.371 1.24.588 1.81l-3.375 2.453a1 1 0 00-.364 1.118l1.287 3.966c.3.922-.755 1.688-1.54 1.118l-3.375-2.452a1 1 0 00-1.175 0l-3.375 2.452c-.784.57-1.838-.196-1.539-1.118l1.287-3.966a1 1 0 00-.364-1.118L2.049 9.394c-.783-.57-.38-1.81.588-1.81h4.172a1 1 0 00.95-.69l1.29-3.967z"/></svg>
+                <svg class="w-4 h-4 fill-current" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.286 3.967a1 1 0 00.95.69h4.172c.969 0 1.371 1.24.588 1.81l-3.375 2.453a1 1 0 00-.364 1.118l1.287 3.966c.3.922-.755 1.688-1.54 1.118l-3.375-2.452a1 1 0 00-1.175 0l-3.375 2.452c-.784.57-1.838-.196-1.539-1.118l1.287-3.966a1 1 0 00-.364-1.118L2.049 9.394c-.783-.57-.38-1.81.588-1.81h4.172a1 1 0 00.95-.69l1.29-3.967z"/></svg>
+                <svg class="w-4 h-4 fill-current" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.286 3.967a1 1 0 00.95.69h4.172c.969 0 1.371 1.24.588 1.81l-3.375 2.453a1 1 0 00-.364 1.118l1.287 3.966c.3.922-.755 1.688-1.54 1.118l-3.375-2.452a1 1 0 00-1.175 0l-3.375 2.452c-.784.57-1.838-.196-1.539-1.118l1.287-3.966a1 1 0 00-.364-1.118L2.049 9.394c-.783-.57-.38-1.81.588-1.81h4.172a1 1 0 00.95-.69l1.29-3.967z"/></svg>
+                <svg class="w-4 h-4 fill-current" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.286 3.967a1 1 0 00.95.69h4.172c.969 0 1.371 1.24.588 1.81l-3.375 2.453a1 1 0 00-.364 1.118l1.287 3.966c.3.922-.755 1.688-1.54 1.118l-3.375-2.452a1 1 0 00-1.175 0l-3.375 2.452c-.784.57-1.838-.196-1.539-1.118l1.287-3.966a1 1 0 00-.364-1.118L2.049 9.394c-.783-.57-.38-1.81.588-1.81h4.172a1 1 0 00.95-.69l1.29-3.967z"/></svg>
+              </div>
+              <p class="text-charcoal/85 text-sm sm:text-base leading-relaxed">
+                &ldquo;We furnished our entire new office and home study through Raj Furniture—executive chairs, computer desks, and a custom wardrobe. Direct store pricing saved us thousands, and their installation team was polite and punctual.&rdquo;
+              </p>
+            </div>
+            <div class="mt-6 pt-4 border-t border-walnut/10 flex items-center gap-3">
+              <div class="w-10 h-10 rounded-full bg-walnut-light text-cream font-serif font-bold flex items-center justify-center text-sm">IS</div>
+              <div>
+                <p class="font-bold text-walnut text-sm">Imran Shaikh</p>
+                <p class="text-xs text-stone-500">Purchased Office Desks &amp; Executive Chairs</p>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== CONTACT & INQUIRY SECTION ===================== -->
+    <section id="contact" class="py-16 sm:py-24 bg-cream-warm/80 border-t border-walnut/10">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-12 items-start">
+
+          <!-- Left: Direct Store Details -->
+          <div class="lg:col-span-5 space-y-6">
+            <div>
+              <span class="text-xs font-bold uppercase tracking-widest text-ambercta">Get In Touch</span>
+              <h2 class="font-serif text-3xl sm:text-4xl font-bold text-walnut mt-2">
+                Visit, Call, or Message Us for a Free Quote
+              </h2>
+              <p class="text-charcoal/80 mt-3 text-base leading-relaxed">
+                Have questions about dimensions, wood quality, mattress firmness, or pricing? Reach out directly—no call centers, just honest guidance from our team.
+              </p>
+            </div>
+
+            <!-- Contact Info Card -->
+            <div class="bg-white rounded-2xl p-6 sm:p-7 shadow-card border border-walnut/10 space-y-5">
+              <div class="flex items-start gap-4">
+                <div class="w-11 h-11 rounded-xl bg-walnut/5 text-walnut flex items-center justify-center shrink-0">
+                  <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M19 21v-2a4 4 0 0 0-4-4H9a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/></svg>
+                </div>
+                <div>
+                  <p class="text-xs font-semibold uppercase tracking-wider text-stone-500">Owner &amp; Founder</p>
+                  <p class="text-lg font-bold text-walnut">Munna Nadaf</p>
+                  <p class="text-xs text-stone-600">Serving Raj Furniture customers since 2002</p>
+                </div>
+              </div>
+
+              <div class="flex items-start gap-4">
+                <div class="w-11 h-11 rounded-xl bg-ambercta/10 text-ambercta flex items-center justify-center shrink-0">
+                  <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+                </div>
+                <div>
+                  <p class="text-xs font-semibold uppercase tracking-wider text-stone-500">Phone / WhatsApp</p>
+                  <a href="tel:+919975496989" class="text-lg font-bold text-walnut hover:text-ambercta transition-colors">+91 9975496989</a>
+                  <div class="mt-1">
+                    <a href="https://wa.me/919975496989?text=Hello%20Munna%20ji%2C%20I%20would%20like%20to%20inquire%20about%20Raj%20Furniture%20products." target="_blank" rel="noopener noreferrer" class="text-xs font-semibold text-green-700 hover:underline inline-flex items-center gap-1">
+                      Chat instantly on WhatsApp &rarr;
+                    </a>
+                  </div>
+                </div>
+              </div>
+
+              <div class="flex items-start gap-4">
+                <div class="w-11 h-11 rounded-xl bg-walnut/5 text-walnut flex items-center justify-center shrink-0">
+                  <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect width="20" height="16" x="2" y="4" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg>
+                </div>
+                <div>
+                  <p class="text-xs font-semibold uppercase tracking-wider text-stone-500">Email Inquiries</p>
+                  <a href="mailto:afzalnadaf75@gmail.com" class="text-base font-bold text-walnut hover:text-ambercta transition-colors break-all">afzalnadaf75@gmail.com</a>
+                </div>
+              </div>
+            </div>
+
+            <!-- Store Promise Banner -->
+            <div class="rounded-2xl bg-walnut text-cream p-5 flex items-center gap-4">
+              <div class="w-11 h-11 rounded-xl bg-ambercta text-white flex items-center justify-center shrink-0 font-serif font-bold text-lg">
+                24+
+              </div>
+              <p class="text-xs sm:text-sm text-cream/90 leading-relaxed">
+                <strong class="text-white block">Same-Day Quotes &amp; Honest Advice</strong>
+                Quick response on phone &amp; WhatsApp for standard catalog items and custom room measurements.
+              </p>
+            </div>
+          </div>
+
+          <!-- Right: Interactive Inquiry Form -->
+          <div class="lg:col-span-7">
+            <div class="bg-white rounded-3xl p-6 sm:p-10 shadow-soft border border-walnut/10">
+              <h3 class="font-serif text-2xl sm:text-3xl font-bold text-walnut">Request a Quote or Inquiry</h3>
+              <p class="text-sm text-stone-600 mt-1.5 mb-6">Fill in your details below and send directly to our store team.</p>
+
+              <form id="inquiry-form" class="space-y-5" novalidate>
+                <div class="grid grid-cols-1 sm:grid-cols-2 gap-5">
+                  <div>
+                    <label for="customer-name" class="block text-sm font-semibold text-walnut mb-1.5">Your Name <span class="text-ambercta">*</span></label>
+                    <input
+                      type="text"
+                      id="customer-name"
+                      name="name"
+                      required
+                      placeholder="e.g., Rahul Patil"
+                      class="w-full px-4 py-3 rounded-xl border border-walnut/20 bg-cream/40 text-charcoal placeholder:text-stone-400 focus:outline-none focus:ring-2 focus:ring-ambercta focus:border-transparent transition"
+                    />
+                  </div>
+                  <div>
+                    <label for="customer-phone" class="block text-sm font-semibold text-walnut mb-1.5">Phone / WhatsApp Number <span class="text-ambercta">*</span></label>
+                    <input
+                      type="tel"
+                      id="customer-phone"
+                      name="phone"
+                      required
+                      placeholder="e.g., +91 98XXXXXXXX"
+                      class="w-full px-4 py-3 rounded-xl border border-walnut/20 bg-cream/40 text-charcoal placeholder:text-stone-400 focus:outline-none focus:ring-2 focus:ring-ambercta focus:border-transparent transition"
+                    />
+                  </div>
+                </div>
+
+                <div>
+                  <label for="furniture-item" class="block text-sm font-semibold text-walnut mb-1.5">Furniture Item Interested In <span class="text-ambercta">*</span></label>
+                  <select
+                    id="furniture-item"
+                    name="item"
+                    required
+                    class="w-full px-4 py-3 rounded-xl border border-walnut/20 bg-cream/40 text-charcoal focus:outline-none focus:ring-2 focus:ring-ambercta focus:border-transparent transition"
+                  >
+                    <option value="">-- Select a Furniture or Bedding Item --</option>
+                    <optgroup label="Sleep &amp; Bedding">
+                      <option value="Orthopedic & Spring Mattresses">Orthopedic &amp; Spring Mattresses</option>
+                      <option value="Memory Foam Pillows">Memory Foam Pillows</option>
+                      <option value="King & Queen Size Wooden Beds">King &amp; Queen Size Wooden Beds</option>
+                      <option value="Bedside Tables">Bedside Tables</option>
+                    </optgroup>
+                    <optgroup label="Living Room">
+                      <option value="L-Shape & 3+1+1 Sofas">L-Shape &amp; 3+1+1 Sofas</option>
+                      <option value="Space-Saving Sofa-Cum-Beds">Space-Saving Sofa-Cum-Beds</option>
+                      <option value="Center Tables">Center Tables</option>
+                    </optgroup>
+                    <optgroup label="Storage &amp; Dining">
+                      <option value="Multi-door Cupboards / Wardrobes">Multi-door Cupboards / Wardrobes</option>
+                      <option value="Ventilated Shoe Racks">Ventilated Shoe Racks</option>
+                      <option value="4 & 6-Seater Dining Tables">4 &amp; 6-Seater Dining Tables</option>
+                    </optgroup>
+                    <optgroup label="Office Furniture">
+                      <option value="Ergonomic Office Tables">Ergonomic Office Tables</option>
+                      <option value="Computer Desks">Computer Desks</option>
+                      <option value="Executive Chairs">Executive Chairs</option>
+                    </optgroup>
+                    <optgroup label="Bespoke Solutions">
+                      <option value="Custom Size / Made-to-Order Furniture">Custom Size / Made-to-Order Furniture</option>
+                      <option value="Complete Home / Office Package">Complete Home / Office Package</option>
+                    </optgroup>
+                  </select>
+                </div>
+
+                <div>
+                  <label for="customer-message" class="block text-sm font-semibold text-walnut mb-1.5">Message / Dimensions / Requirements</label>
+                  <textarea
+                    id="customer-message"
+                    name="message"
+                    rows="4"
+                    placeholder="Share preferred dimensions, mattress size (King/Queen/Single), wood finish, or delivery area..."
+                    class="w-full px-4 py-3 rounded-xl border border-walnut/20 bg-cream/40 text-charcoal placeholder:text-stone-400 focus:outline-none focus:ring-2 focus:ring-ambercta focus:border-transparent transition resize-y"
+                  ></textarea>
+                </div>
+
+                <!-- Form Error Message -->
+                <div id="form-error" class="hidden rounded-xl bg-red-50 border border-red-200 px-4 py-3 text-sm text-red-700 font-medium" role="alert"></div>
+
+                <button
+                  type="submit"
+                  class="w-full inline-flex items-center justify-center gap-2 px-6 py-4 rounded-xl text-base font-semibold text-white bg-ambercta hover:bg-ambercta-hover shadow-soft transition-all"
+                >
+                  Submit Inquiry &amp; Get Quote
+                  <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m22 2-7 20-4-9-9-4Z"/><path d="M22 2 11 13"/></svg>
+                </button>
+              </form>
+
+              <!-- Interactive Submission Confirmation Panel -->
+              <div id="form-success" class="hidden mt-6 rounded-2xl bg-green-50 border border-green-200 p-6 space-y-4" role="status">
+                <div class="flex items-start gap-3">
+                  <div class="w-9 h-9 rounded-full bg-green-600 text-white flex items-center justify-center shrink-0">
+                    <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>
+                  </div>
+                  <div>
+                    <h4 class="font-bold text-green-900 text-base">Thank you! Your inquiry is ready to send.</h4>
+                    <p id="form-summary-text" class="text-sm text-green-800 mt-1"></p>
+                  </div>
+                </div>
+                <div class="flex flex-col sm:flex-row gap-3 pt-1">
+                  <a id="whatsapp-dispatch-btn" href="#" target="_blank" rel="noopener noreferrer" class="flex-1 inline-flex items-center justify-center gap-2 px-5 py-3 rounded-xl text-sm font-semibold text-white bg-green-600 hover:bg-green-700 transition-colors">
+                    Send Now via WhatsApp
+                  </a>
+                  <a id="email-dispatch-btn" href="#" class="flex-1 inline-flex items-center justify-center gap-2 px-5 py-3 rounded-xl text-sm font-semibold text-walnut bg-white border border-walnut/20 hover:bg-cream-warm transition-colors">
+                    Send via Email
+                  </a>
+                </div>
+              </div>
+
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ===================== FOOTER ===================== -->
+  <footer class="bg-walnut-dark text-cream/85 pt-14 pb-8 border-t border-white/10">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="grid grid-cols-1 md:grid-cols-12 gap-10 pb-10 border-b border-white/10">
+
+        <div class="md:col-span-5 space-y-4">
+          <div class="flex items-center gap-2.5">
+            <span class="font-serif text-2xl font-bold text-white">Raj Furniture</span>
+            <span class="px-2.5 py-0.5 rounded-full text-[11px] font-semibold uppercase bg-ambercta/20 text-amber-300 border border-amber-400/30">
+              Est. 2002
+            </span>
+          </div>
+          <p class="text-sm text-cream/75 leading-relaxed max-w-sm">
+            Crafting comfort and durable furniture for Indian homes &amp; offices for over 24 years. Orthopedic mattresses, solid wood beds, sofas, wardrobes, and custom orders.
+          </p>
+        </div>
+
+        <div class="md:col-span-3 space-y-3">
+          <h3 class="text-sm font-bold uppercase tracking-wider text-white">Quick Links</h3>
+          <ul class="space-y-2 text-sm">
+            <li><a href="#home" class="hover:text-amber-400 transition-colors">Home</a></li>
+            <li><a href="#catalog" class="hover:text-amber-400 transition-colors">Product Catalog</a></li>
+            <li><a href="#why-us" class="hover:text-amber-400 transition-colors">Why Choose Us</a></li>
+            <li><a href="#custom-orders" class="hover:text-amber-400 transition-colors">Custom Orders</a></li>
+            <li><a href="#contact" class="hover:text-amber-400 transition-colors">Contact &amp; Quote</a></li>
+          </ul>
+        </div>
+
+        <div class="md:col-span-4 space-y-3">
+          <h3 class="text-sm font-bold uppercase tracking-wider text-white">Direct Contact</h3>
+          <ul class="space-y-2 text-sm">
+            <li><span class="text-cream/60">Owner:</span> <strong class="text-white">Munna Nadaf</strong></li>
+            <li>
+              <span class="text-cream/60">Phone / WhatsApp:</span>
+              <a href="tel:+919975496989" class="text-amber-300 hover:underline font-medium">+91 9975496989</a>
+            </li>
+            <li>
+              <span class="text-cream/60">Email:</span>
+              <a href="mailto:afzalnadaf75@gmail.com" class="hover:text-amber-400 transition-colors">afzalnadaf75@gmail.com</a>
+            </li>
+          </ul>
+        </div>
+
+      </div>
+
+      <div class="pt-7 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-cream/60">
+        <p>&copy; 2002&ndash;2026 Raj Furniture. All rights reserved.</p>
+        <p>Built on 24+ Years of Trust &amp; Craftsmanship.</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ===================== FLOATING WHATSAPP BUTTON ===================== -->
+  <a
+    href="https://wa.me/919975496989?text=Hello%20Raj%20Furniture%2C%20I%20would%20like%20to%20inquire%20about%20your%20furniture."
+    target="_blank"
+    rel="noopener noreferrer"
+    aria-label="Chat with Raj Furniture on WhatsApp"
+    class="fixed bottom-5 right-5 z-50 group flex items-center gap-2.5 bg-green-600 hover:bg-green-700 text-white px-4 py-3.5 rounded-full shadow-2xl transition-all transform hover:-translate-y-1 focus:outline-none focus:ring-4 focus:ring-green-400/50"
+  >
+    <svg class="w-6 h-6 shrink-0" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+      <path d="M12.031 2c-5.516 0-9.969 4.453-9.969 9.969 0 1.766.469 3.484 1.344 5l-1.406 5.156 5.281-1.391c1.469.797 3.109 1.219 4.75 1.219 5.516 0 9.969-4.453 9.969-9.969S17.547 2 12.031 2zm5.813 14.125c-.25.703-1.438 1.344-2 1.422-.516.078-1.172.109-1.891-.125-.438-.141-1-.328-1.719-.641-3.031-1.313-5.016-4.375-5.172-4.578-.156-.203-1.234-1.641-1.234-3.125s.781-2.219 1.063-2.516c.281-.297.609-.375.813-.375.203 0 .406 0 .578.016.188.016.438-.078.688.531.25.609.859 2.094.938 2.25.078.156.125.344.016.547-.109.203-.156.328-.313.5-.156.172-.328.391-.469.531-.156.156-.328.328-.141.641.188.313.844 1.391 1.813 2.25 1.25 1.109 2.297 1.453 2.609 1.609.313.156.5.125.688-.078.188-.203.797-.922 1.016-1.234.219-.313.422-.266.719-.156.297.109 1.875.891 2.203 1.047.328.156.547.234.625.359.078.125.078.734-.172 1.438z"/>
+    </svg>
+    <span class="hidden sm:inline text-sm font-semibold pr-1">WhatsApp Us</span>
+  </a>
+
+  <!-- ===================== VANILLA JAVASCRIPT ===================== -->
+  <script>
+    // 1. Product Catalog Data (All 4 Categories & 13 Items)
+    const products = [
+      // Sleep & Bedding
+      {
+        name: "Orthopedic & Spring Mattresses",
+        category: "sleep",
+        categoryLabel: "Sleep & Bedding",
+        tag: "Back Support",
+        description: "Engineered for healthy spinal alignment with high-density bonded foam, pocket springs, and breathable quilted covers in custom thicknesses.",
+        image: "https://images.unsplash.com/photo-1524061614234-8449637d36ce?auto=format&fit=crop&w=900&q=80"
+      },
+      {
+        name: "Memory Foam Pillows",
+        category: "sleep",
+        categoryLabel: "Sleep & Bedding",
+        tag: "Neck Relief",
+        description: "Pressure-relieving contour & plush memory foam pillows that cradle your neck and shoulders for deep, uninterrupted sleep.",
+        image: "https://images.unsplash.com/photo-1575037073615-2cbf1c16f3e5?auto=format&fit=crop&w=900&q=80"
+      },
+      {
+        name: "King & Queen Size Wooden Beds",
+        category: "sleep",
+        categoryLabel: "Sleep & Bedding",
+        tag: "Box & Hydraulic",
+        description: "Heavy-duty seasoned wood frames with optional hydraulic or box storage—built to stay rock-solid and squeak-free for decades.",
+        image: "https://images.unsplash.com/photo-1631049421450-348ccd7f8949?auto=format&fit=crop&w=900&q=80"
+      },
+      {
+        name: "Bedside Tables",
+        category: "sleep",
+        categoryLabel: "Sleep & Bedding",
+        tag: "Solid Finish",
+        description: "Compact, smooth-gliding drawer nightstands crafted to match your bed polish, offering clean storage for books, lamps, and essentials.",
+        image: "https://images.unsplash.com/photo-1522771739844-6a9f6d5f14af?auto=format&fit=crop&w=900&q=80"
+      },
+
+      // Living Room
+      {
+        name: "L-Shape & 3+1+1 Sofas",
+        category: "living",
+        categoryLabel: "Living Room",
+        tag: "Custom Fabrics",
+        description: "Plush high-resilience cushions on kiln-dried hardwood frames. Available in stain-resistant velvet, suede, or breathable linen.",
+        image: "https://images.unsplash.com/photo-1757416654883-c73c67b3382b?auto=format&fit=crop&w=900&q=80"
+      },
+      {
+        name: "Space-Saving Sofa-Cum-Beds",
+        category: "living",
+        categoryLabel: "Living Room",
+        tag: "Dual Purpose",
+        description: "Effortless fold-out mechanism transforming your daytime lounge into a supportive guest bed—ideal for modern apartments.",
+        image: "https://images.unsplash.com/photo-1595334459175-ca2028c2d37b?auto=format&fit=crop&w=900&q=80"
+      },
+      {
+        name: "Center Tables",
+        category: "living",
+        categoryLabel: "Living Room",
+        tag: "Tempered / Wood",
+        description: "Elegant living room coffee and center tables featuring lower magazine shelves, rounded safe edges, and rich walnut or teak finishes.",
+        image: "https://images.unsplash.com/photo-1560185007-5f0bb1866cab?auto=format&fit=crop&w=900&q=80"
+      },
+
+      // Storage & Dining
+      {
+        name: "Multi-door Cupboards / Wardrobes",
+        category: "storage",
+        categoryLabel: "Storage & Dining",
+        tag: "2, 3 & 4 Door",
+        description: "Spacious wardrobes with lockable lockers, full-length mirrors, heavy-duty hinges, and customizable hanging & shelving layouts.",
+        image: "https://images.unsplash.com/photo-1553098455-d1392a0428d0?auto=format&fit=crop&w=900&q=80"
+      },
+      {
+        name: "Ventilated Shoe Racks",
+        category: "storage",
+        categoryLabel: "Storage & Dining",
+        tag: "Odor-Free",
+        description: "Sleek entryway shoe cabinets with breathable louvers, cushioned seating tops, and neatly tiered compartments for family footwear.",
+        image: "https://images.unsplash.com/photo-1585077210671-c162569fbbf0?auto=format&fit=crop&w=900&q=80"
+      },
+      {
+        name: "4 & 6-Seater Dining Tables",
+        category: "storage",
+        categoryLabel: "Storage & Dining",
+        tag: "Family Dining",
+        description: "Warm, inviting wooden and marble-top dining sets paired with ergonomically cushioned chairs built for everyday family meals.",
+        image: "https://images.unsplash.com/photo-1560440021-33f9b867899d?auto=format&fit=crop&w=900&q=80"
+      },
+
+      // Office Furniture
+      {
+        name: "Ergonomic Office Tables",
+        category: "office",
+        categoryLabel: "Office Furniture",
+        tag: "Cable Management",
+        description: "Spacious executive and workstation desks with lockable side pedestals, scratch-resistant surfaces, and clean wire routing.",
+        image: "https://images.unsplash.com/photo-1581374820583-317d45555a82?auto=format&fit=crop&w=900&q=80"
+      },
+      {
+        name: "Computer Desks",
+        category: "office",
+        categoryLabel: "Office Furniture",
+        tag: "WFH & Study",
+        description: "Compact home-office and student study desks with smooth keyboard trays, CPU compartments, and upper book organizers.",
+        image: "https://images.unsplash.com/photo-1623177623442-979c1e42c255?auto=format&fit=crop&w=900&q=80"
+      },
+      {
+        name: "Executive Chairs",
+        category: "office",
+        categoryLabel: "Office Furniture",
+        tag: "Lumbar Support",
+        description: "High-back breathable mesh and leatherette revolving chairs with adjustable height, tilt-lock, and comfortable armrests for long hours.",
+        image: "https://images.unsplash.com/photo-1748721566880-9e8636f3e5c6?auto=format&fit=crop&w=900&q=80"
+      }
+    ];
+
+    // Graceful inline SVG fallback if an external photo ever fails to load
+    const fallbackSvg = "data:image/svg+xml;charset=UTF-8," + encodeURIComponent(`
+      <svg xmlns="http://www.w3.org/2000/svg" width="800" height="600" viewBox="0 0 800 600">
+        <rect width="800" height="600" fill="#F2ECE4"/>
+        <rect x="40" y="40" width="720" height="520" rx="24" fill="#FAF8F5" stroke="#3E2723" stroke-opacity="0.15" stroke-width="3"/>
+        <text x="400" y="290" text-anchor="middle" font-family="Georgia, serif" font-size="34" font-weight="bold" fill="#3E2723">Raj Furniture</text>
+        <text x="400" y="330" text-anchor="middle" font-family="sans-serif" font-size="18" fill="#D97706">Crafted Since 2002</text>
+      </svg>
+    `);
+
+    const catalogGrid = document.getElementById("catalog-grid");
+    const catalogCount = document.getElementById("catalog-count");
+    const filterButtons = document.querySelectorAll(".filter-btn");
+
+    function buildWhatsAppUrl(productName) {
+      const message = `Hello Raj Furniture, I am interested in "${productName}". Please share available sizes, finishes, and pricing.`;
+      return `https://wa.me/919975496989?text=${encodeURIComponent(message)}`;
+    }
+
+    function renderCatalog(selectedCategory = "all") {
+      const filtered = selectedCategory === "all"
+        ? products
+        : products.filter(item => item.category === selectedCategory);
+
+      catalogCount.textContent = filtered.length;
+      catalogGrid.innerHTML = "";
+
+      filtered.forEach((product, idx) => {
+        const card = document.createElement("article");
+        card.className = "animate-card group bg-white rounded-2xl overflow-hidden shadow-card border border-walnut/10 flex flex-col justify-between hover:shadow-soft transition-all duration-300";
+        card.style.animationDelay = `${Math.min(idx * 40, 240)}ms`;
+
+        const waLink = buildWhatsAppUrl(product.name);
+        const safeProductName = product.name.replace(/'/g, "\\'");
+
+        card.innerHTML = `
+          <div>
+            <div class="relative aspect-[16/11] overflow-hidden bg-cream-warm">
+              <img
+                src="${product.image}"
+                alt="${product.name} at Raj Furniture"
+                loading="lazy"
+                onerror="this.onerror=null;this.src='${fallbackSvg}';"
+                class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
+              />
+              <div class="absolute top-3 left-3 flex flex-wrap gap-2">
+                <span class="px-2.5 py-1 rounded-full text-[11px] font-semibold bg-walnut/90 text-cream backdrop-blur-sm">
+                  ${product.categoryLabel}
+                </span>
+              </div>
+              <span class="absolute bottom-3 right-3 px-2.5 py-1 rounded-full text-[11px] font-semibold bg-white/95 text-walnut shadow-sm">
+                ${product.tag}
+              </span>
+            </div>
+
+            <div class="p-6 pb-4">
+              <h3 class="font-serif text-xl font-bold text-walnut group-hover:text-ambercta transition-colors">
+                ${product.name}
+              </h3>
+              <p class="text-sm text-charcoal/80 mt-2.5 leading-relaxed">
+                ${product.description}
+              </p>
+            </div>
+          </div>
+
+          <div class="px-6 pb-6 pt-2 flex flex-col gap-2.5">
+            <a
+              href="${waLink}"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="w-full inline-flex items-center justify-center gap-2 px-4 py-3 rounded-xl text-sm font-semibold text-white bg-ambercta hover:bg-ambercta-hover transition-colors shadow-sm"
+            >
+              <svg class="w-4 h-4 shrink-0" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                <path d="M12.031 2c-5.516 0-9.969 4.453-9.969 9.969 0 1.766.469 3.484 1.344 5l-1.406 5.156 5.281-1.391c1.469.797 3.109 1.219 4.75 1.219 5.516 0 9.969-4.453 9.969-9.969S17.547 2 12.031 2zm5.813 14.125c-.25.703-1.438 1.344-2 1.422-.516.078-1.172.109-1.891-.125-.438-.141-1-.328-1.719-.641-3.031-1.313-5.016-4.375-5.172-4.578-.156-.203-1.234-1.641-1.234-3.125s.781-2.219 1.063-2.516c.281-.297.609-.375.813-.375.203 0 .406 0 .578.016.188.016.438-.078.688.531.25.609.859 2.094.938 2.25.078.156.125.344.016.547-.109.203-.156.328-.313.5-.156.172-.328.391-.469.531-.156.156-.328.328-.141.641.188.313.844 1.391 1.813 2.25 1.25 1.109 2.297 1.453 2.609 1.609.313.156.5.125.688-.078.188-.203.797-.922 1.016-1.234.219-.313.422-.266.719-.156.297.109 1.875.891 2.203 1.047.328.156.547.234.625.359.078.125.078.734-.172 1.438z"/>
+              </svg>
+              Inquire on WhatsApp
+            </a>
+            <button
+              type="button"
+              onclick="selectCatalogItem('${safeProductName}')"
+              class="w-full inline-flex items-center justify-center px-4 py-2 rounded-xl text-xs font-semibold text-walnut hover:bg-cream-warm transition-colors"
+            >
+              Or Request Callback Quote &darr;
+            </button>
+          </div>
+        `;
+        catalogGrid.appendChild(card);
+      });
+    }
+
+    // Filter Button Click Handler
+    filterButtons.forEach(btn => {
+      btn.addEventListener("click", () => {
+        const category = btn.getAttribute("data-category");
+
+        filterButtons.forEach(b => {
+          b.classList.remove("active", "bg-walnut", "text-white", "shadow-sm");
+          b.classList.add("bg-white", "text-walnut", "border", "border-walnut/20");
+        });
+
+        btn.classList.add("active", "bg-walnut", "text-white", "shadow-sm");
+        btn.classList.remove("bg-white", "text-walnut", "border", "border-walnut/20");
+
+        renderCatalog(category);
+      });
+    });
+
+    // Helper: Pre-select an item in the contact form & smooth scroll
+    function selectCatalogItem(itemName) {
+      const selectEl = document.getElementById("furniture-item");
+      const contactSection = document.getElementById("contact");
+
+      for (let i = 0; i < selectEl.options.length; i++) {
+        if (selectEl.options[i].value === itemName) {
+          selectEl.selectedIndex = i;
+          break;
+        }
+      }
+
+      contactSection.scrollIntoView({ behavior: "smooth" });
+      setTimeout(() => {
+        document.getElementById("customer-name").focus();
+      }, 600);
+    }
+
+    // 2. Mobile Menu Toggle
+    const mobileMenuBtn = document.getElementById("mobile-menu-btn");
+    const mobileMenu = document.getElementById("mobile-menu");
+    const menuIconOpen = document.getElementById("menu-icon-open");
+    const menuIconClose = document.getElementById("menu-icon-close");
+    const mobileNavLinks = document.querySelectorAll(".mobile-nav-link");
+
+    function toggleMobileMenu(forceClose = false) {
+      const isCurrentlyOpen = !mobileMenu.classList.contains("hidden");
+      const shouldClose = forceClose || isCurrentlyOpen;
+
+      if (shouldClose) {
+        mobileMenu.classList.add("hidden");
+        menuIconOpen.classList.remove("hidden");
+        menuIconClose.classList.add("hidden");
+        mobileMenuBtn.setAttribute("aria-expanded", "false");
+      } else {
+        mobileMenu.classList.remove("hidden");
+        menuIconOpen.classList.add("hidden");
+        menuIconClose.classList.remove("hidden");
+        mobileMenuBtn.setAttribute("aria-expanded", "true");
+      }
+    }
+
+    mobileMenuBtn.addEventListener("click", () => toggleMobileMenu(false));
+    mobileNavLinks.forEach(link => {
+      link.addEventListener("click", () => toggleMobileMenu(true));
+    });
+
+    // 3. Navbar Shadow on Scroll
+    const navbar = document.getElementById("navbar");
+    window.addEventListener("scroll", () => {
+      if (window.scrollY > 16) {
+        navbar.classList.add("shadow-md");
+      } else {
+        navbar.classList.remove("shadow-md");
+      }
+    });
+
+    // 4. Interactive Inquiry Form Handling (Client Validation + WhatsApp & Email Dispatch)
+    const inquiryForm = document.getElementById("inquiry-form");
+    const formError = document.getElementById("form-error");
+    const formSuccess = document.getElementById("form-success");
+    const formSummaryText = document.getElementById("form-summary-text");
+    const whatsappDispatchBtn = document.getElementById("whatsapp-dispatch-btn");
+    const emailDispatchBtn = document.getElementById("email-dispatch-btn");
+
+    inquiryForm.addEventListener("submit", (e) => {
+      e.preventDefault();
+      formError.classList.add("hidden");
+      formSuccess.classList.add("hidden");
+
+      const name = document.getElementById("customer-name").value.trim();
+      const phone = document.getElementById("customer-phone").value.trim();
+      const item = document.getElementById("furniture-item").value.trim();
+      const message = document.getElementById("customer-message").value.trim();
+
+      if (!name) {
+        formError.textContent = "Please enter your name so we know how to address you.";
+        formError.classList.remove("hidden");
+        return;
+      }
+
+      const digitsOnly = phone.replace(/\D/g, "");
+      if (digitsOnly.length < 10) {
+        formError.textContent = "Please enter a valid 10-digit phone or WhatsApp number.";
+        formError.classList.remove("hidden");
+        return;
+      }
+
+      if (!item) {
+        formError.textContent = "Please select the furniture or bedding item you are interested in.";
+        formError.classList.remove("hidden");
+        return;
+      }
+
+      const fullMessage =
+        `Hello Raj Furniture,\n` +
+        `Name: ${name}\n` +
+        `Phone: ${phone}\n` +
+        `Interested In: ${item}\n` +
+        `Details: ${message || "Please share pricing, sizes, and availability."}`;
+
+      whatsappDispatchBtn.href = `https://wa.me/919975496989?text=${encodeURIComponent(fullMessage)}`;
+      emailDispatchBtn.href = `mailto:afzalnadaf75@gmail.com?subject=${encodeURIComponent("Raj Furniture Inquiry: " + item)}&body=${encodeURIComponent(fullMessage)}`;
+
+      formSummaryText.textContent = `${name} (${phone}) — Inquiry for ${item}. Click below to send directly to Munna Nadaf on WhatsApp or Email.`;
+      formSuccess.classList.remove("hidden");
+      formSuccess.scrollIntoView({ behavior: "smooth", block: "nearest" });
+    });
+
+    // Initial render of all 13 products
+    renderCatalog("all");
+  </script>
+</body>
+</html>
